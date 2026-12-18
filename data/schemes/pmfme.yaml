@@ -1,0 +1,43 @@
+id: pmfme
+name_en: PMFME Micro Food Processing Scheme (illustrative)
+name_kn: ಪಿಎಂಎಫ್‌ಎಂಇ ಸಣ್ಣ ಆಹಾರ ಸಂಸ್ಕರಣಾ ಯೋಜನೆ (ಮಾದರಿ ಮಾಹಿತಿ)
+department: Ministry of Food Processing Industries
+source_url: https://pmfme.mofpi.gov.in
+last_verified: "2026-01-01"
+verify: true
+benefit_summary: Illustrative credit-linked support for micro food processing enterprises, SHGs, and FPOs; confirm subsidy ceiling and DPR rules officially.
+benefit_summary_kn: ಸಣ್ಣ ಆಹಾರ ಸಂಸ್ಕರಣಾ ಘಟಕಗಳು, ಸ್ವಸಹಾಯ ಗುಂಪುಗಳು ಮತ್ತು ಎಫ್‌ಪಿಒಗಳಿಗೆ ಸಾಲ ಆಧಾರಿತ ನೆರವು; ಸಬ್ಸಿಡಿ ಮಿತಿ ಮತ್ತು ಡಿಪಿಆರ್ ನಿಯಮಗಳನ್ನು ಅಧಿಕೃತವಾಗಿ ದೃಢೀಕರಿಸಿ.
+audience: micro_enterprise
+rules:
+  all:
+    - field: has_enterprise
+      op: "=="
+      value: true
+      label_en: Operates or plans a micro food processing unit
+      label_kn: ಸಣ್ಣ ಆಹಾರ ಸಂಸ್ಕರಣಾ ಘಟಕ ನಡೆಸುತ್ತಿರುವುದು ಅಥವಾ ಪ್ರಾರಂಭಿಸುವುದು
+    - field: age
+      op: ">="
+      value: 18
+      label_en: Applicant is an adult
+      label_kn: ಅರ್ಜಿದಾರರು ವಯಸ್ಕರಾಗಿರಬೇಕು
+    - field: has_bank_account
+      op: "=="
+      value: true
+      label_en: Has a bank account for project loan linkage
+      label_kn: ಯೋಜನಾ ಸಾಲಕ್ಕಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದಿರುವುದು
+  any: []
+  none: []
+documents:
+  - Detailed Project Report (DPR)
+  - Enterprise registration / Udyam or SHG resolution
+  - Bank account statement and KYC at lending bank
+deadlines:
+  - Rolling applications reviewed by District Level Committee
+apply_steps_en:
+  - Contact the District Resource Person at the District Industries Centre or agriculture office.
+  - Prepare a basic project report for your food processing activity.
+  - Submit the application on the official PMFME portal for bank and district review.
+apply_steps_kn:
+  - ಜಿಲ್ಲಾ ಕೈಗಾರಿಕಾ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ಕಚೇರಿಯಲ್ಲಿರುವ ಜಿಲ್ಲಾ ಸಂಪನ್ಮೂಲ ವ್ಯಕ್ತಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.
+  - ನಿಮ್ಮ ಆಹಾರ ಸಂಸ್ಕರಣಾ ಘಟಕಕ್ಕಾಗಿ ಸರಳ ಯೋಜನಾ ವರದಿ ಸಿದ್ಧಪಡಿಸಿ.
+  - ಬ್ಯಾಂಕ್ ಮತ್ತು ಜಿಲ್ಲಾ ಮಟ್ಟದ ಪರಿಶೀಲನೆಗಾಗಿ ಅಧಿಕೃತ ಪಿಎಂಎಫ್‌ಎಂಇ ಜಾಲತಾಣದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.

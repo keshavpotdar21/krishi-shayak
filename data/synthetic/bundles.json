@@ -1,0 +1,7 @@
+{
+  "pm-kisan": ["pmfby", "kcc"],
+  "pmfby": ["pm-kisan", "krishi-bhagya"],
+  "kcc": ["pm-kisan", "pmfby"],
+  "krishi-bhagya": ["pm-kisan", "pmfby"],
+  "pmfme": ["kcc"]
+}

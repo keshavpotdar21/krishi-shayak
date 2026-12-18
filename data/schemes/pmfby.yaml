@@ -1,0 +1,49 @@
+id: pmfby
+name_en: Pradhan Mantri Fasal Bima Yojana (illustrative)
+name_kn: ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ (ಮಾದರಿ ಮಾಹಿತಿ)
+department: Ministry of Agriculture and Farmers Welfare / KSDA
+source_url: https://pmfby.gov.in
+last_verified: "2026-01-01"
+verify: true
+benefit_summary: Illustrative crop loss insurance coverage against natural calamities, pests, and diseases; confirm premium rates and cutoff dates officially.
+benefit_summary_kn: ಪ್ರಕೃತಿ ವಿಕೋಪ, ಕೀಟ ಮತ್ತು ರೋಗಗಳಿಂದ ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ವಿಮೆ ರಕ್ಷಣೆ; ಪ್ರೀಮಿಯಂ ದರ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕಗಳನ್ನು ಅಧಿಕೃತವಾಗಿ ದೃಢೀಕರಿಸಿ.
+audience: farmer
+rules:
+  all:
+    - field: land_acres
+      op: ">"
+      value: 0
+      label_en: Cultivates notified agricultural land
+      label_kn: ಅಧಿಸೂಚಿತ ಕೃಷಿ ಭೂಮಿಯಲ್ಲಿ ಸಾಗುವಳಿ
+    - field: has_bank_account
+      op: "=="
+      value: true
+      label_en: Has a bank account for claim settlement
+      label_kn: ವಿಮಾ ಪರಿಹಾರಕ್ಕಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದಿರುವುದು
+  any:
+    - field: crops
+      op: intersects
+      value:
+        - paddy
+        - maize
+        - ragi
+        - cotton
+        - groundnut
+        - tur
+      label_en: Grows a notified insured crop
+      label_kn: ಅಧಿಸೂಚಿತ ವಿಮಾ ಬೆಳೆ ಬೆಳೆಯುವುದು
+  none: []
+documents:
+  - Land RTC / Pahani or valid tenancy certificate
+  - Sowing declaration / crop certificate
+  - Bank passbook copy
+deadlines:
+  - Kharif and Rabi enrollment cutoff dates as notified by state agriculture department
+apply_steps_en:
+  - Check notified crops for your hobli at the Raitha Samparka Kendra.
+  - Enroll before the seasonal cutoff via bank, CSC, or official crop insurance portal.
+  - Retain the policy receipt and report any crop loss within the official reporting window.
+apply_steps_kn:
+  - ನಿಮ್ಮ ಹೋಬಳಿಗೆ ಅಧಿಸೂಚಿತ ಬೆಳೆಗಳನ್ನು ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.
+  - ಬ್ಯಾಂಕ್, ಸಿಎಸ್‌ಸಿ ಅಥವಾ ಅಧಿಕೃತ ಬೆಳೆ ವಿಮೆ ಜಾಲತಾಣದ ಮೂಲಕ ಅಂತಿಮ ದಿನಾಂಕದೊಳಗೆ ನೋಂದಾಯಿಸಿ.
+  - ವಿಮಾ ರಸೀದಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಿ ಮತ್ತು ಬೆಳೆ ನಷ್ಟವಾದರೆ ನಿಗದಿತ ಅವಧಿಯೊಳಗೆ ವರದಿ ಮಾಡಿ.

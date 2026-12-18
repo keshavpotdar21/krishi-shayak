@@ -1,0 +1,43 @@
+id: pm-kisan
+name_en: PM-KISAN Samman Nidhi (illustrative)
+name_kn: ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ (ಮಾದರಿ ಮಾಹಿತಿ)
+department: Department of Agriculture and Farmers Welfare
+source_url: https://pmkisan.gov.in
+last_verified: "2026-01-01"
+verify: true
+benefit_summary: Illustrative income support benefit as per official PM-KISAN guidelines; confirm exact amount and installment dates on official portal.
+benefit_summary_kn: ಅಧಿಕೃತ ಪಿಎಂ-ಕಿಸಾನ್ ಮಾರ್ಗಸೂಚಿಗಳ ಪ್ರಕಾರ ಆದಾಯ ಬೆಂಬಲ; ನಿಖರ ಮೊತ್ತ ಮತ್ತು ದಿನಾಂಕಗಳನ್ನು ಅಧಿಕೃತ ಜಾಲತಾಣದಲ್ಲಿ ದೃಢೀಕರಿಸಿ.
+audience: farmer
+rules:
+  all:
+    - field: land_acres
+      op: ">"
+      value: 0
+      label_en: Owns or cultivates agricultural land
+      label_kn: ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವುದು ಅಥವಾ ಸಾಗುವಳಿ ಮಾಡುವುದು
+    - field: has_bank_account
+      op: "=="
+      value: true
+      label_en: Active bank account linked for DBT
+      label_kn: ಡಿಬಿಟಿಗಾಗಿ ಸಕ್ರಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದಿರುವುದು
+  any: []
+  none:
+    - field: is_govt_employee
+      op: "=="
+      value: true
+      label_en: Not a serving or retired government employee
+      label_kn: ಸರ್ಕಾರಿ ನೌಕರರಾಗಿರಬಾರದು
+documents:
+  - Land ownership record (RTC / Pahani)
+  - Bank passbook for DBT verification
+  - Identity proof at local CSC or Raitha Samparka Kendra
+deadlines:
+  - Confirm installment e-KYC window on official portal
+apply_steps_en:
+  - Visit nearest Raitha Samparka Kendra or Common Service Centre with land records.
+  - Complete farmer registration and e-KYC using official portal verification.
+  - Track installment status through your registered mobile number.
+apply_steps_kn:
+  - ಭೂ ದಾಖಲೆಗಳೊಂದಿಗೆ ಸಮೀಪದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ ಸಿಎಸ್‌ಸಿ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.
+  - ಅಧಿಕೃತ ಜಾಲತಾಣದ ಮೂಲಕ ರೈತ ನೋಂದಣಿ ಮತ್ತು ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ.
+  - ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯ ಮೂಲಕ ಕಂತಿನ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.

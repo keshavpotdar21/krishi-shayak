@@ -1,0 +1,20 @@
+{
+  "Mandya": {
+    "forecast_en": "Light evening showers expected over the next 48 hours; temperatures 21C to 30C.",
+    "forecast_kn": "ಮುಂದಿನ 48 ಗಂಟೆಗಳಲ್ಲಿ ಸಂಜೆ ಹಗುರ ಮಳೆ ಸಾಧ್ಯತೆ; ತಾಪಮಾನ 21C ರಿಂದ 30C.",
+    "advisory_en": "Ensure drainage channels in paddy fields are clear and avoid spraying during afternoon wind.",
+    "advisory_kn": "ಭತ್ತದ ಗದ್ದೆಗಳಲ್ಲಿ ನೀರು ಹರಿದುಹೋಗುವ ಕಾಲುವೆಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ ಮತ್ತು ಗಾಳಿ ಇರುವಾಗ ಸಿಂಪಡಣೆ ತಪ್ಪಿಸಿ."
+  },
+  "Hassan": {
+    "forecast_en": "Partly cloudy skies with dry daytime breeze; temperatures 18C to 28C.",
+    "forecast_kn": "ಭಾಗಶಃ ಮೋಡ ಕವಿದ ವಾತಾವರಣ ಮತ್ತು ಒಣ ಗಾಳಿ; ತಾಪಮಾನ 18C ರಿಂದ 28C.",
+    "advisory_en": "Good window for harvesting mature ragi and sun-drying grains safely.",
+    "advisory_kn": "ಬಲಿತ ರಾಗಿ ಕಟಾವು ಮಾಡಲು ಮತ್ತು ಧಾನ್ಯಗಳನ್ನು ಒಣಗಿಸಲು ಉತ್ತಮ ಸಮಯ."
+  },
+  "Tumakuru": {
+    "forecast_en": "Dry weather with low humidity; temperatures 20C to 32C.",
+    "forecast_kn": "ಒಣ ಹವಾಮಾನ ಮತ್ತು ಕಡಿಮೆ ಆರ್ದ್ರತೆ; ತಾಪಮಾನ 20C ರಿಂದ 32C.",
+    "advisory_en": "Irrigate groundnut plots early morning or late evening to reduce evaporation loss.",
+    "advisory_kn": "ನೀರಿನ ಆವಿಯಾಗುವಿಕೆಯನ್ನು ತಡೆಯಲು ಶೇಂಗಾ ಬೆಳೆಗೆ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ನೀರು ಹಾಯಿಸಿ."
+  }
+}

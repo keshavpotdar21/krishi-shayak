@@ -1,0 +1,43 @@
+id: kcc
+name_en: Kisan Credit Card (illustrative)
+name_kn: ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (ಮಾದರಿ ಮಾಹಿತಿ)
+department: Department of Financial Services / NABARD / Banks
+source_url: https://www.myscheme.gov.in
+last_verified: "2026-01-01"
+verify: true
+benefit_summary: Illustrative short-term crop cultivation credit facility; confirm interest rate and credit limit with your bank branch.
+benefit_summary_kn: ಕೃಷಿ ಸಾಗುವಳಿ ವೆಚ್ಚಕ್ಕಾಗಿ ಅಲ್ಪಾವಧಿ ಸಾಲ ಸೌಲಭ್ಯ; ಬಡ್ಡಿ ದರ ಮತ್ತು ಸಾಲದ ಮಿತಿಯನ್ನು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಯಲ್ಲಿ ದೃಢೀಕರಿಸಿ.
+audience: farmer
+rules:
+  all:
+    - field: land_acres
+      op: ">"
+      value: 0
+      label_en: Active farmer cultivating agricultural land
+      label_kn: ಕೃಷಿ ಭೂಮಿ ಸಾಗುವಳಿ ಮಾಡುವ ಸಕ್ರಿಯ ರೈತ
+    - field: age
+      op: ">="
+      value: 18
+      label_en: Minimum age requirement met
+      label_kn: ಕನಿಷ್ಠ ವಯೋಮಿತಿ ಪೂರೈಕೆ
+    - field: has_bank_account
+      op: "=="
+      value: true
+      label_en: Maintains a bank account
+      label_kn: ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದಿರುವುದು
+  any: []
+  none: []
+documents:
+  - Land ownership or cultivation proof (RTC / Pahani)
+  - Two passport-size photographs
+  - Bank KYC documents at branch
+deadlines:
+  - Open throughout the year at cooperative and commercial banks
+apply_steps_en:
+  - Visit your nearest cooperative society, RRB, or public sector bank branch.
+  - Submit the KCC application form along with land and crop cultivation details.
+  - Complete bank verification to receive the Kisan Credit Card.
+apply_steps_kn:
+  - ಸಮೀಪದ ಸಹಕಾರಿ ಸಂಘ, ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕ್ ಅಥವಾ ರಾಷ್ಟ್ರೀಕೃತ ಬ್ಯಾಂಕ್ ಶಾಖೆಗೆ ಭೇಟಿ ನೀಡಿ.
+  - ಭೂ ಮತ್ತು ಬೆಳೆ ವಿವರಗಳೊಂದಿಗೆ ಕೆಸಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.
+  - ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನೆಯ ನಂತರ ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ.

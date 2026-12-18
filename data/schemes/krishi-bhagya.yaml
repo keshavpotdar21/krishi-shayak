@@ -1,0 +1,43 @@
+id: krishi-bhagya
+name_en: Karnataka Krishi Bhagya Scheme (illustrative)
+name_kn: ಕರ್ನಾಟಕ ಕೃಷಿ ಭಾಗ್ಯ ಯೋಜನೆ (ಮಾದರಿ ಮಾಹಿತಿ)
+department: Karnataka State Department of Agriculture (KSDA)
+source_url: https://raitamitra.karnataka.gov.in
+last_verified: "2026-01-01"
+verify: true
+benefit_summary: Illustrative rainwater harvesting, farm pond, and micro-irrigation support for rainfed Karnataka farmers; confirm category norms and subsidy percentage with KSDA.
+benefit_summary_kn: ಕರ್ನಾಟಕದ ಮಳೆಯಾಶ್ರಿತ ರೈತರಿಗೆ ಕೃಷಿ ಹೊಂಡ, ಮಳೆನೀರು ಕೊಯ್ಲು ಮತ್ತು ಸೂಕ್ಷ್ಮ ನೀರಾವರಿ ನೆರವು; ಸಹಾಯಧನ ವಿವರಗಳನ್ನು ಕೃಷಿ ಇಲಾಖೆಯಿಂದ ದೃಢೀಕರಿಸಿ.
+audience: farmer
+rules:
+  all:
+    - field: land_acres
+      op: ">="
+      value: 1
+      label_en: Holds minimum cultivable land area
+      label_kn: ಕನಿಷ್ಠ ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವುದು
+    - field: irrigation
+      op: "=="
+      value: rainfed
+      label_en: Farm relies primarily on rainfed cultivation
+      label_kn: ಮಳೆಯಾಶ್ರಿತ ಕೃಷಿ ಭೂಮಿಯಾಗಿರುವುದು
+    - field: has_bank_account
+      op: "=="
+      value: true
+      label_en: Has bank account for DBT subsidy transfer
+      label_kn: ಡಿಬಿಟಿ ಸಹಾಯಧನಕ್ಕಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದಿರುವುದು
+  any: []
+  none: []
+documents:
+  - FRUITS Farmer ID and RTC / Pahani
+  - Bank passbook copy
+  - Category certificate if applicable
+deadlines:
+  - Apply during annual KSDA taluk-level target window
+apply_steps_en:
+  - Visit your hobli Raitha Samparka Kendra with your FRUITS ID and RTC.
+  - Submit the Krishi Bhagya farm pond application for field inspection.
+  - Complete construction and verification before claiming subsidy via DBT.
+apply_steps_kn:
+  - ಫ್ರೂಟ್ಸ್ ಐಡಿ ಮತ್ತು ಆರ್‌ಟಿಸಿ ದಾಖಲೆಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಹೋಬಳಿ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.
+  - ಸ್ಥಳ ಪರಿಶೀಲನೆಗಾಗಿ ಕೃಷಿ ಭಾಗ್ಯ ಕೃಷಿ ಹೊಂಡ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.
+  - ನಿರ್ಮಾಣ ಮತ್ತು ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಂಡ ನಂತರ ಡಿಬಿಟಿ ಮೂಲಕ ಸಹಾಯಧನ ಪಡೆಯಿರಿ.

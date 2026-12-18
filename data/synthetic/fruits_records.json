@@ -1,0 +1,53 @@
+{
+  "9000000001": {
+    "fruits_id": "FRUITS-SYN-0001",
+    "name": "Basavaraju M",
+    "village": "Kiragavalu",
+    "hobli": "Kiragavalu",
+    "taluk": "Mandya",
+    "district": "Mandya",
+    "land_acres": 2.4,
+    "crops": ["paddy", "ragi"],
+    "category": "OBC",
+    "gender": "M",
+    "age": 42,
+    "irrigation": "rainfed",
+    "has_bank_account": true,
+    "has_enterprise": false,
+    "is_govt_employee": false
+  },
+  "9000000002": {
+    "fruits_id": "FRUITS-SYN-0002",
+    "name": "Lakshmi Devi",
+    "village": "Dudda",
+    "hobli": "Dudda",
+    "taluk": "Mandya",
+    "district": "Mandya",
+    "land_acres": 1.5,
+    "crops": ["maize", "tur"],
+    "category": "SC",
+    "gender": "F",
+    "age": 36,
+    "irrigation": "rainfed",
+    "has_bank_account": true,
+    "has_enterprise": true,
+    "is_govt_employee": false
+  },
+  "9000000003": {
+    "fruits_id": "FRUITS-SYN-0003",
+    "name": "Ramesh Gowda",
+    "village": "Shantigrama",
+    "hobli": "Shantigrama",
+    "taluk": "Hassan",
+    "district": "Hassan",
+    "land_acres": 3.0,
+    "crops": ["ragi", "potato"],
+    "category": "General",
+    "gender": "M",
+    "age": 49,
+    "irrigation": "irrigated",
+    "has_bank_account": false,
+    "has_enterprise": false,
+    "is_govt_employee": false
+  }
+}
